@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-16T00:00:00Z",
+  "title": "Design System: InklusiKerja",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Advocate Teal",
+        "canonical": "oklch(47% 0.088 196)",
+        "tonalRamp": [
+          "oklch(15% 0.040 196)",
+          "oklch(23% 0.060 196)",
+          "oklch(33% 0.075 196)",
+          "oklch(47% 0.088 196)",
+          "oklch(58% 0.080 196)",
+          "oklch(70% 0.065 196)",
+          "oklch(82% 0.040 196)",
+          "oklch(94% 0.015 196)"
+        ]
+      },
+      "primary-dark": {
+        "role": "primary",
+        "displayName": "Deep Advocate",
+        "canonical": "oklch(38% 0.078 196)",
+        "tonalRamp": [
+          "oklch(10% 0.030 196)",
+          "oklch(18% 0.050 196)",
+          "oklch(28% 0.065 196)",
+          "oklch(38% 0.078 196)",
+          "oklch(49% 0.080 196)",
+          "oklch(62% 0.068 196)",
+          "oklch(76% 0.042 196)",
+          "oklch(91% 0.016 196)"
+        ]
+      },
+      "primary-light": {
+        "role": "primary",
+        "displayName": "Teal Mist",
+        "canonical": "oklch(94% 0.015 196)",
+        "tonalRamp": [
+          "oklch(55% 0.080 196)",
+          "oklch(63% 0.072 196)",
+          "oklch(71% 0.058 196)",
+          "oklch(79% 0.040 196)",
+          "oklch(86% 0.028 196)",
+          "oklch(91% 0.020 196)",
+          "oklch(94% 0.015 196)",
+          "oklch(97% 0.007 196)"
+        ]
+      },
+      "bg-parchment": {
+        "role": "neutral",
+        "displayName": "Parchment",
+        "canonical": "oklch(97% 0.005 80)",
+        "tonalRamp": [
+          "oklch(30% 0.008 80)",
+          "oklch(44% 0.008 80)",
+          "oklch(57% 0.007 80)",
+          "oklch(68% 0.007 80)",
+          "oklch(78% 0.006 80)",
+          "oklch(87% 0.006 80)",
+          "oklch(93% 0.005 80)",
+          "oklch(97% 0.005 80)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Clean White",
+        "canonical": "oklch(99% 0.002 80)",
+        "tonalRamp": [
+          "oklch(40% 0.004 80)",
+          "oklch(52% 0.004 80)",
+          "oklch(63% 0.003 80)",
+          "oklch(73% 0.003 80)",
+          "oklch(82% 0.003 80)",
+          "oklch(89% 0.002 80)",
+          "oklch(95% 0.002 80)",
+          "oklch(99% 0.002 80)"
+        ]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Ash Lift",
+        "canonical": "oklch(94% 0.006 80)",
+        "tonalRamp": [
+          "oklch(35% 0.007 80)",
+          "oklch(48% 0.007 80)",
+          "oklch(60% 0.007 80)",
+          "oklch(70% 0.006 80)",
+          "oklch(80% 0.006 80)",
+          "oklch(88% 0.006 80)",
+          "oklch(94% 0.006 80)",
+          "oklch(98% 0.003 80)"
+        ]
+      },
+      "text-near-black": {
+        "role": "neutral",
+        "displayName": "Near Black",
+        "canonical": "oklch(18% 0.006 80)",
+        "tonalRamp": [
+          "oklch(10% 0.003 80)",
+          "oklch(18% 0.006 80)",
+          "oklch(28% 0.008 80)",
+          "oklch(40% 0.008 80)",
+          "oklch(54% 0.007 80)",
+          "oklch(67% 0.006 80)",
+          "oklch(80% 0.005 80)",
+          "oklch(93% 0.003 80)"
+        ]
+      },
+      "status-success": {
+        "role": "semantic",
+        "displayName": "Success Green",
+        "canonical": "oklch(52% 0.145 145)",
+        "tonalRamp": [
+          "oklch(18% 0.080 145)",
+          "oklch(27% 0.105 145)",
+          "oklch(37% 0.125 145)",
+          "oklch(48% 0.140 145)",
+          "oklch(52% 0.145 145)",
+          "oklch(64% 0.120 145)",
+          "oklch(78% 0.080 145)",
+          "oklch(91% 0.035 145)"
+        ]
+      },
+      "status-warning": {
+        "role": "semantic",
+        "displayName": "Warning Amber",
+        "canonical": "oklch(67% 0.150 72)",
+        "tonalRamp": [
+          "oklch(22% 0.070 72)",
+          "oklch(33% 0.095 72)",
+          "oklch(45% 0.120 72)",
+          "oklch(56% 0.140 72)",
+          "oklch(67% 0.150 72)",
+          "oklch(76% 0.130 72)",
+          "oklch(86% 0.090 72)",
+          "oklch(94% 0.040 72)"
+        ]
+      },
+      "status-danger": {
+        "role": "semantic",
+        "displayName": "Danger Red",
+        "canonical": "oklch(55% 0.220 29)",
+        "tonalRamp": [
+          "oklch(20% 0.110 29)",
+          "oklch(30% 0.150 29)",
+          "oklch(40% 0.185 29)",
+          "oklch(50% 0.210 29)",
+          "oklch(55% 0.220 29)",
+          "oklch(65% 0.180 29)",
+          "oklch(78% 0.110 29)",
+          "oklch(92% 0.040 29)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Landing page hero headlines only. Never inside app dashboards." },
+      "headline": { "displayName": "Headline", "purpose": "Page-level titles and major section headers." },
+      "title": { "displayName": "Title", "purpose": "Card titles, modal headers, subsection headings." },
+      "body": { "displayName": "Body", "purpose": "Prose and multi-sentence descriptions. Max 65-75ch." },
+      "label": { "displayName": "Label", "purpose": "Form labels, nav items, button text, metadata. The workhorse." },
+      "caption": { "displayName": "Caption", "purpose": "Legal footnotes, timestamps, secondary metadata." }
+    },
+    "shadows": [
+      {
+        "name": "whisper",
+        "value": "0 1px 2px rgba(0, 0, 0, 0.05)",
+        "purpose": "Sticky navbar at rest. Barely present — separates nav from page without visual weight."
+      },
+      {
+        "name": "resting",
+        "value": "0 1px 4px rgba(0, 0, 0, 0.08)",
+        "purpose": "Card default. Prevents white card from dissolving into white surface."
+      },
+      {
+        "name": "lifted",
+        "value": "0 4px 16px rgba(18, 116, 122, 0.10)",
+        "purpose": "Card hover state, elevated dialogs. Teal tint becomes perceptible."
+      },
+      {
+        "name": "prominent",
+        "value": "0 8px 32px rgba(18, 116, 122, 0.12)",
+        "purpose": "Match score hero card and pinned structural elements. Most pronounced shadow in system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "fast-state",
+        "value": "0.15s ease",
+        "purpose": "Button hover/active, nav item hover, input focus. Immediate feedback."
+      },
+      {
+        "name": "card-transition",
+        "value": "0.2s ease",
+        "purpose": "Card shadow and border transitions on hover."
+      },
+      {
+        "name": "score-ring",
+        "value": "stroke-dashoffset 0.6s ease",
+        "purpose": "MatchScoreRing fill animation on mount. The one choreographed moment allowed."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "375px", "purpose": "Minimum supported width." },
+      { "name": "tablet", "value": "768px", "purpose": "Sidebar collapses to bottom tab bar below this." },
+      { "name": "desktop", "value": "1160px", "purpose": "Max content width for landing page sections." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main CTA. Advocate Teal fill. Used for submit actions, primary page CTAs, and key confirmations.",
+      "html": "<button class=\"ds-btn-primary\">Daftar Sekarang</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #12747a; color: #ffffff; padding: 10px 20px; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; border: none; cursor: pointer; transition: background 0.15s ease, box-shadow 0.15s ease; white-space: nowrap; line-height: 1.5; } .ds-btn-primary:hover { background: #0d5459; box-shadow: 0 4px 12px rgba(18, 116, 122, 0.20); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(232, 244, 245, 0.8); } .ds-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting action. Teal Mist fill. Used alongside primary buttons to provide a lower-emphasis option.",
+      "html": "<button class=\"ds-btn-secondary\">Pelajari Lebih Lanjut</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #e8f4f5; color: #12747a; padding: 10px 20px; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; border: none; cursor: pointer; transition: background 0.15s ease; white-space: nowrap; line-height: 1.5; } .ds-btn-secondary:hover { background: #d4ecee; } .ds-btn-secondary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(232, 244, 245, 0.8); } .ds-btn-secondary:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Tertiary action. Transparent with border. Used in navbars and alongside stronger CTAs.",
+      "html": "<button class=\"ds-btn-ghost\">Masuk</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: transparent; color: #12747a; padding: 10px 20px; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; border: 1px solid #e5e4e1; cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease; white-space: nowrap; line-height: 1.5; } .ds-btn-ghost:hover { background: #e8f4f5; border-color: #12747a; } .ds-btn-ghost:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(232, 244, 245, 0.8); } .ds-btn-ghost:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Primary content container. White on parchment page background. Requires the parchment base to appear lifted.",
+      "html": "<div class=\"ds-card\"><h3 class=\"ds-card-title\">Pencocokan Skill Cerdas</h3><p class=\"ds-card-body\">Model AI berbahasa Indonesia mencocokkan skill kandidat dengan lowongan dan merekomendasikan akomodasi kerja yang spesifik.</p></div>",
+      "css": ".ds-card { background: #ffffff; border: 1px solid #e5e4e1; border-radius: 16px; padding: 24px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08); transition: box-shadow 0.2s ease, border-color 0.2s ease; } .ds-card:hover { box-shadow: 0 4px 16px rgba(18, 116, 122, 0.10); border-color: #c9c8c4; } .ds-card-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 600; color: #1a1a1a; margin: 0 0 10px; line-height: 1.3; } .ds-card-body { font-family: 'DM Sans', sans-serif; font-size: 14px; color: #6b7280; line-height: 1.6; margin: 0; }"
+    },
+    {
+      "name": "Input Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form text input. Ash Lift background makes it appear gently sunken into card surfaces.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ex-input\">Nama Lengkap</label><input class=\"ds-input\" id=\"ex-input\" type=\"text\" placeholder=\"Masukkan nama lengkap...\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-label { font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; color: #1a1a1a; } .ds-input { background: #f0efec; border: 1px solid #e5e4e1; border-radius: 6px; padding: 10px 14px; font-family: 'DM Sans', sans-serif; font-size: 14px; color: #1a1a1a; width: 100%; outline: none; transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease; } .ds-input::placeholder { color: #9ca3af; } .ds-input:focus { border-color: #12747a; box-shadow: 0 0 0 3px rgba(232, 244, 245, 0.8); background: #ffffff; } .ds-input:disabled { opacity: 0.5; cursor: not-allowed; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "description": "Confirmed skill tag. Teal Mist background with Advocate Teal text. Used in candidate profiles and job listings.",
+      "html": "<span class=\"ds-chip-skill\">React</span>",
+      "css": ".ds-chip-skill { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 9999px; background: #e8f4f5; color: #12747a; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; white-space: nowrap; }"
+    },
+    {
+      "name": "Skill Gap Chip",
+      "kind": "chip",
+      "description": "Missing skill indicator. Amber background with warning text and ! prefix. Appears in the match results skill gap section.",
+      "html": "<span class=\"ds-chip-gap\"><span class=\"ds-chip-gap-icon\">!</span>TypeScript</span>",
+      "css": ".ds-chip-gap { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 9999px; background: #fef3c7; color: #ca8a04; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; border: 1px solid #fde68a; white-space: nowrap; } .ds-chip-gap-icon { font-size: 12px; font-weight: 700; }"
+    },
+    {
+      "name": "LAYAK Verdict",
+      "kind": "custom",
+      "description": "Wage compliance pass verdict. The most important UI element in the system. Always full-width pill, always dominant.",
+      "html": "<div class=\"ds-verdict-layak\">&#10003; LAYAK &#8212; Memenuhi Standar UMP/UMK</div>",
+      "css": ".ds-verdict-layak { display: block; padding: 12px 24px; border-radius: 9999px; background: #dcfce7; color: #16a34a; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 700; text-align: center; border: 1px solid #bbf7d0; width: 100%; }"
+    },
+    {
+      "name": "TIDAK LAYAK Verdict",
+      "kind": "custom",
+      "description": "Wage compliance fail verdict. Red pill, equally dominant as LAYAK. Includes the deficit amount inline.",
+      "html": "<div class=\"ds-verdict-tidak\">&#10007; TIDAK LAYAK &#8212; Di bawah Rp 567.381 dari standar</div>",
+      "css": ".ds-verdict-tidak { display: block; padding: 12px 24px; border-radius: 9999px; background: #fee2e2; color: #dc2626; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 700; text-align: center; border: 1px solid #fecaca; width: 100%; }"
+    },
+    {
+      "name": "Sidebar Nav Item (Active)",
+      "kind": "nav",
+      "description": "Active state of a sidebar navigation item. Teal Mist background with 2px primary left border indicator.",
+      "html": "<div class=\"ds-nav-item ds-nav-active\"><svg class=\"ds-nav-icon\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg><span class=\"ds-nav-label\">Cari Kerja</span></div>",
+      "css": ".ds-nav-item { display: flex; align-items: center; gap: 12px; padding: 11px 20px; cursor: pointer; border-left: 2px solid transparent; background: transparent; transition: background 0.15s ease; color: #6b7280; } .ds-nav-item:hover:not(.ds-nav-active) { background: #f0efec; } .ds-nav-active { border-left-color: #12747a; background: #e8f4f5; color: #12747a; } .ds-nav-icon { flex-shrink: 0; } .ds-nav-label { font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 400; color: inherit; } .ds-nav-active .ds-nav-label { font-weight: 600; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Civic Advocate",
+    "overview": "InklusiKerja's design speaks from a position of institutional authority used in service of fairness. This is not a neutral marketplace: it is an active advocate for candidates navigating real barriers, and the visual language must carry that conviction. The palette is anchored by Advocate Teal, a color that reads as purposeful, trustworthy, and distinctly Indonesian in its civic register. Surfaces are warm parchment, not clinical white. Type is structured but never mechanical.\n\nThe system earns its authority through precision: exact wage figures displayed side-by-side, match scores shown as percentages with an animated ring, accommodation checklists with named items and icons. Nothing is vague, nothing is decorative for its own sake. The most important moment in the entire product is when a user reads their wage verdict — LAYAK or TIDAK LAYAK — and the design must make that moment unmissable.\n\nThis system explicitly refuses: startup-bubbly rounded-everything aesthetics, purple or blue gradient SaaS tropes, glassmorphism effects, generic hero illustrations or AI stock imagery, and the dead zone between corporate-cold government website and cheerful generic job board.",
+    "keyCharacteristics": [
+      "Advocate Teal as the load-bearing identity color, used with restraint so its appearances carry weight",
+      "Warm parchment base surfaces (never clinical white) throughout the app shell",
+      "Teal-tinted shadows rather than pure black — the system's most distinctive technical choice",
+      "Structural sidebar navigation for the app context; fixed top bar with blur for the landing page",
+      "Wage verdict (LAYAK / TIDAK LAYAK) as the highest-priority visual element in the system",
+      "All icon-bearing elements use Lucide icons at 1.5px stroke — consistent stroke weight throughout"
+    ],
+    "rules": [
+      { "name": "The Advocate Rule", "body": "Advocate Teal appears on fewer than 30% of any given screen at full saturation. Its power comes from selectivity: active states, CTAs, the match score hero. When it fills the hero card, that card IS the signal — everything else recedes.", "section": "colors" },
+      { "name": "The Verdict Rule", "body": "LAYAK (#16a34a) and TIDAK LAYAK (#dc2626) are the most visually dominant elements on any screen that contains them. No decorative element, header, or illustration competes with their legibility. The verdict pill is always font-weight 700, full width, border-radius 9999px.", "section": "colors" },
+      { "name": "The Warm Palette Rule", "body": "Every neutral — backgrounds, borders, text — tilts warm (toward the amber-hued axis), not cool. This separates the system from the cold institutional palette it deliberately avoids.", "section": "colors" },
+      { "name": "The Teal Shadow Rule", "body": "All shadows at Lifted/Prominent levels use rgba(18, 116, 122, ...) — the Advocate Teal hue — rather than rgba(0, 0, 0, ...). This is the system's single most distinctive technical choice.", "section": "elevation" },
+      { "name": "The Flat-by-Default Rule", "body": "Surfaces are flat at rest. Shadows appear as a response to state (hover, focus, pinned) or structural role (match score hero). Do not add shadow to a card simply to create visual interest.", "section": "elevation" },
+      { "name": "The Indonesian First Rule", "body": "Plus Jakarta Sans is non-negotiable for headings. It was designed for Indonesian language and carries the product's identity as an Indonesian-made platform. Roboto, Inter, Poppins, and their variants are prohibited.", "section": "typography" },
+      { "name": "The Label Rule", "body": "DM Sans 500 at 14px is the most-used type in the entire system. It is not a supporting character — it is the primary legibility vehicle for form-heavy app screens. Never drop below 13px for interactive or informational content.", "section": "typography" }
+    ],
+    "dos": [
+      "Do use Advocate Teal (#12747a) as the primary trust signal: CTAs, active nav states, icon chip backgrounds, the match score hero card.",
+      "Do use teal-tinted shadows at Lifted/Prominent levels: rgba(18, 116, 122, ...) not rgba(0, 0, 0, ...).",
+      "Do use Plus Jakarta Sans for all headings. It is the product's Indonesian identity in typographic form.",
+      "Do make LAYAK / TIDAK LAYAK the visually dominant element — font-weight 700, full-width pill, uncompeted contrast — on any screen that contains it.",
+      "Do use parchment (#f8f7f4) as the page background. The warmth is intentional.",
+      "Do use Ash Lift (#f0efec) as the form field background so inputs appear gently sunken within white card surfaces.",
+      "Do keep spacing in 8px multiples: 8, 16, 24, 32, 48, 64px.",
+      "Do cap body prose at 65-75 characters per line.",
+      "Do apply prefers-reduced-motion to all transitions and animations.",
+      "Do use Lucide React icons at strokeWidth 1.5 exclusively.",
+      "Do show focus-visible as a 3px ring in Teal Mist on all interactive elements."
+    ],
+    "donts": [
+      "Don't use purple, violet, or blue gradients anywhere.",
+      "Don't use glassmorphism: decorative blur cards, backdrop-filter blur on content surfaces.",
+      "Don't use generic hero illustrations or AI stock imagery.",
+      "Don't use Inter, Roboto, Poppins, or any font other than Plus Jakarta Sans (headings) and DM Sans (body).",
+      "Don't use pure black (#000000) for text — use Near Black (#1a1a1a).",
+      "Don't use pure white (#ffffff) for the page background — use Parchment (#f8f7f4).",
+      "Don't use border-left or border-right greater than 1px as a decorative colored stripe on content cards, callouts, or alerts.",
+      "Don't use gradient text (background-clip: text).",
+      "Don't bury the wage verdict. LAYAK / TIDAK LAYAK is never a small badge, a muted chip, or a secondary element.",
+      "Don't use flashy or choreographed animations. All transitions are state responses: 0.15-0.20s ease.",
+      "Don't use more than 3 font weights per page.",
+      "Don't use card borders as the only visual separator.",
+      "Don't use a corporate-cold government-website aesthetic.",
+      "Don't use the startup-bubbly all-radius-xl rounded-everything aesthetic.",
+      "Don't make candidate and company flows visually or navigationally ambiguous.",
+      "Don't nest a white card inside another white card."
+    ]
+  }
+}
